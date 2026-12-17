@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asif Mahfooz | Frontend / Web Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="side">
+  <a href="#top">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  <small>asifmahfooz0@gmail.com</small>
+</nav>
+
+<header id="top">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hero">
+    <small>&lt;hello world /&gt; I am</small>
+    <h1>Asif <span>Mahfooz</span></h1>
+    <p class="role"><b id="role"></b></p>
+    <a class="btn p" href="#about">Find out more</a><a class="btn o" href="#contact">Hire me</a>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<section id="about"><div class="wrap rev">
+  <h2>I turn designs into pixels and data into pages.</h2>
+  <p class="lead">Web designer and developer with nearly 3 years of experience building responsive, SEO-friendly websites and dynamic PHP/MySQL applications. I connect clean front ends to backend systems with AJAX and APIs, and use AI tools like Claude and ChatGPT to speed up coding while reviewing every output. B.Sc. (Mathematics) graduate.</p>
+  <div class="stats"><div><strong data-n="3">0</strong><span>Years in web dev</span></div><div><strong data-n="4">0</strong><span>Roles held</span></div><div><strong data-n="6">0</strong><span>Years running a business</span></div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="work"><div class="wrap"><h2>Projects</h2><p class="lead">Things I have built, from the work history on my resume.</p></div>
+  <div class="wrap grid" id="grid"></div>
+</section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section class="edu"><div class="wrap rev">
+  <h2>Education</h2>
+  <p><strong>B.Sc. (Mathematics)</strong>, L.N.M.U., Darbhanga, Bihar (M.L.S.M. College), 2020 - 2024</p>
+  <p><strong>Intermediate of Science (Mathematics)</strong>, B.S.E.B., Patna, Bihar (M.G. College, Darbhanga), 2018 - 2020</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Let's build something.</h2>
+  <p class="lead">Have a project or a job opening? Send a message and I will reply within a day or two.</p>
+  <div class="cw">
+    <div class="info rev">
+      <p>asifmahfooz0@gmail.com</p><p>+91 8544585846</p><p>Laxmi Nagar, Delhi - 110092</p>
+    </div>
+    <form id="cform" class="rev">
+      <div id="flash" role="status"></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="name">Your name</label><input id="name" name="name" maxlength="100" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" maxlength="150" required>
+      <label for="subject">Subject</label><input id="subject" name="subject" maxlength="150" required>
+      <label for="message">Message</label><textarea id="message" name="message" required></textarea>
+      <button class="btn p" type="submit" id="sendbtn">Send message</button>
+    </form>
+  </div>
+</div></section>
+
+<footer>© <span id="yr"></span> Asif Mahfooz · <a href="mailto:asifmahfooz0@gmail.com">asifmahfooz0@gmail.com</a></footer>
+<a id="up" href="#top" aria-label="Back to top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>
